@@ -1,16 +1,19 @@
-## Hi there 👋
+![Banner](https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:1f6feb&height=170&text=Gabriel%20Alves&fontColor=ffffff&fontSize=44)
 
-<!--
-**gabrielalmeidaalves-hue/gabrielalmeidaalves-hue** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Estudante da UTFPR | Em busca de estágio em desenvolvimento back-end
 
-Here are some ideas to get you started:
+Sou estudante da Universidade Tecnológica Federal do Paraná (UTFPR), com foco em desenvolvimento back-end. Trabalho com JavaScript e Node.js e gosto de criar projetos práticos que resolvam problemas reais.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Tecnologias
+
+![Skills](https://skillicons.dev/icons?i=js,nodejs,postgres,git,github&theme=dark)
+
+### Projetos em destaque
+
+- [Vestiê](link-do-repositorio):Loja virtual de roupas com catálogo de produtos, carrinho de compras e gerenciamento de pedidos. Desenvolvida com JavaScript, Node.js e PostgreSQL.
+
+
+### Contato
+
+
+[![E-mail](https://img.shields.io/badge/E--mail-000000?style=flat&logo=gmail&logoColor=white)](mailto:gabrieldealmeidaalves124@gmail.com)
