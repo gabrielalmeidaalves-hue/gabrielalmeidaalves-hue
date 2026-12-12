@@ -10,7 +10,7 @@ Sou estudante da Universidade Tecnológica Federal do Paraná (UTFPR), com foco 
 
 ### Projetos em destaque
 
-- [Vestiê](link-do-repositorio):Loja virtual de roupas com catálogo de produtos, carrinho de compras e gerenciamento de pedidos. Desenvolvida com JavaScript, Node.js e PostgreSQL.
+- [Vestiê](https://github.com/gabrielalmeidaalves-hue/Gabriel_Alves-4Bim-StyleShop): Loja virtual de roupas com catálogo de produtos, carrinho de compras e gerenciamento de pedidos. Desenvolvida com JavaScript, Node.js e PostgreSQL.
 
 
 ### Contato
